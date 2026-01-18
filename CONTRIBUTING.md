@@ -1,0 +1,1 @@
+Educational contributions only.
